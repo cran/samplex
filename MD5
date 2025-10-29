@@ -1,0 +1,10 @@
+37f74c3da168df9458478c502af3a718 *DESCRIPTION
+b80413c65b1e8379c9b97a2fe20cbf92 *LICENSE
+4489ed6bdf023ffb775fa2a16a4da29a *NAMESPACE
+104066375b450a4dfa656d20eb3f56b4 *R/run_app.R
+a5169109f12c32fafa0ef3ce7e1c423b *build/vignette.rds
+5199f2645a5fe0326da8f1b0b7dcb41a *inst/app/app.R
+0d547a415f098ee98152a769d6442225 *inst/doc/samplex-intro.Rmd
+903d116eea9d9882ad62b82a87769fdc *inst/doc/samplex-intro.html
+8b20a9977280b8ba4890623cd4db6b55 *man/samplex.Rd
+0d547a415f098ee98152a769d6442225 *vignettes/samplex-intro.Rmd
